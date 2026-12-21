@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: arviz
-  version: "1.3.0"
+  version: "1.4.0"
   python_min: "3.12"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9e332c0a0da370cb1c00823678065e9b0462fbdf1efa0f38c37485cc78c8a576
+  sha256: f93375d0df12d859f44221b3ff619f1c8e6fc409dbadf00572993baea476b27d
 
 build:
   number: 0
